@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ScamDetect AI Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>🛡 ScamDetect AI Pro</h1>
+
+<p>
+Générateur de messages de vérification
+</p>
+
+</header>
+
+
+
+<main>
+
+
+<section class="panel">
+
+
+<h2>Générateur</h2>
+
+
+<label>
+Situation
+</label>
+
+
+<select id="categorie">
+
+<option value="identite">
+👤 Vérification identité
+</option>
+
+
+<option value="visio">
+📹 Demande vidéo
+</option>
+
+
+<option value="argent">
+💶 Demande financière
+</option>
+
+
+<option value="urgence">
+🚨 Situation urgente
+</option>
+
+
+<option value="coherence">
+🔎 Incohérence
+</option>
+
+
+<option value="relation">
+❤️ Relation
+</option>
+
+
+<option value="photo">
+📷 Photo
+</option>
+
+
+<option value="reseaux">
+🌐 Réseaux sociaux
+</option>
+
+
+</select>
+
+
+
+
+<label>
+Style
+</label>
+
+
+<select id="ton">
+
+
+<option value="doux">
+🙂 Doux
+</option>
+
+
+<option value="normal">
+🧐 Normal
+</option>
+
+
+<option value="ferme">
+⚠️ Prudent
+</option>
+
+
+</select>
+
+
+
+
+<label>
+Contexte
+</label>
+
+
+<select id="contexte">
+
+
+<option value="premier">
+🆕 Premier contact
+</option>
+
+
+<option value="relation">
+❤️ Début relation
+</option>
+
+
+<option value="doute">
+🔎 Doute
+</option>
+
+
+<option value="argent">
+💶 Argent demandé
+</option>
+
+
+</select>
+
+
+
+
+<button onclick="genererMessage()">
+
+✨ Générer
+
+</button>
+
+
+
+<textarea 
+id="resultat"
+readonly
+placeholder="Votre message apparaîtra ici">
+</textarea>
+
+
+
+<div class="actions">
+
+
+<button onclick="copierMessage()">
+
+📋 Copier
+
+</button>
+
+
+<button onclick="favori()">
+
+⭐ Favori
+
+</button>
+
+
+<button onclick="suivant()">
+
+➡ Suivant
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="panel">
+
+
+<h2>
+Recherche historique
+</h2>
+
+
+<input 
+id="recherche"
+type="text"
+placeholder="🔎 Rechercher..."
+onkeyup="rechercher()">
+
+
+</section>
+
+
+
+
+
+<section class="panel">
+
+
+<h2>
+Historique
+</h2>
+
+
+<div id="historique">
+
+Aucun message
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="panel">
+
+
+<h2>
+Favoris
+</h2>
+
+
+<div id="listeFavoris">
+
+Aucun favori
+
+</div>
+
+
+</section>
+
+
+</main>
+
+
+
+
+
+<script>
+
+
+// Chargement de la base JSON
+
+fetch("data/messages.json")
+
+.then(response => response.json())
+
+.then(data => {
+
+
+window.messages=data;
+
+
+console.log(
+"Base messages chargée",
+data
+);
+
+
+})
+
+.catch(error=>{
+
+
+console.error(
+"Erreur chargement JSON",
+error
+);
+
+
+});
+
+
+
+</script>
+
+
+
+<script src="adaptation.js"></script>
+
+<script src="app.js"></script>
+
+
+
+</body>
+
+</html>
