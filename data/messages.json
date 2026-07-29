@@ -1,0 +1,97 @@
+{
+  "identite": [
+    "J'aime bien savoir avec qui je discute réellement. Est-ce qu'un petit appel vidéo serait possible quand tu seras disponible ?",
+    "Je préfère mettre un visage sur nos échanges avant de continuer à mieux nous connaître.",
+    "Pour être à l'aise dans une conversation, j'aime bien confirmer que nous sommes bien les personnes que nous disons être.",
+    "Une courte discussion en direct me permettrait de mieux faire connaissance.",
+    "Je trouve important de créer une relation basée sur la confiance et la transparence."
+  ],
+
+  "visio": [
+    "Quand tu auras un moment, on pourrait faire quelques minutes en vidéo pour discuter plus naturellement.",
+    "Je trouve les échanges plus agréables quand on peut se voir et parler directement.",
+    "Un petit appel vidéo me ferait plaisir, dis-moi quand tu serais disponible.",
+    "J'aimerais bien partager un moment en direct plutôt que seulement par messages.",
+    "Quelques minutes en visioconférence permettraient de mieux se connaître."
+  ],
+
+  "argent": [
+    "Je préfère prendre mon temps avant toute question financière.",
+    "Je ne fais pas de transfert d'argent dans une relation commencée uniquement en ligne.",
+    "Pour moi, la confiance se construit avec le temps avant de parler d'argent.",
+    "Je préfère continuer à apprendre à connaître une personne avant toute aide financière.",
+    "Je garde toujours une certaine prudence concernant les demandes d'argent."
+  ],
+
+  "urgence": [
+    "Je comprends ta situation, mais je préfère prendre le temps de vérifier avant d'agir.",
+    "Je préfère réfléchir calmement avant de prendre une décision importante.",
+    "J'aime avoir toutes les informations avant de faire quoi que ce soit.",
+    "Je comprends que ce soit urgent, mais je préfère rester prudent.",
+    "Avant toute action, j'aimerais mieux comprendre la situation."
+  ],
+
+  "coherence": [
+    "Je veux être certain d'avoir bien compris ce que tu m'expliques. Tu peux préciser ce point ?",
+    "Je crois avoir manqué un détail, peux-tu reprendre cette partie ?",
+    "Je préfère demander plutôt que mal interpréter tes propos.",
+    "Tu peux m'expliquer cette situation un peu plus clairement ?",
+    "J'aimerais comprendre la chronologie pour être sûr de bien suivre."
+  ],
+
+  "relation": [
+    "J'apprécie nos échanges et j'aime apprendre à connaître quelqu'un progressivement.",
+    "Pour moi, une relation se construit avec du temps, de la confiance et de la sincérité.",
+    "J'aime découvrir une personne naturellement, sans précipiter les choses.",
+    "Je préfère construire une relation basée sur des échanges authentiques.",
+    "Le plus important pour moi est de bien se connaître avant d'aller plus loin."
+  ],
+
+  "photo": [
+    "J'aime bien découvrir les petits moments du quotidien. Tu as des photos récentes de tes activités ?",
+    "Cette photo est intéressante, tu peux me raconter où elle a été prise ?",
+    "J'aime les photos naturelles qui montrent la vie de tous les jours.",
+    "Tu prends souvent des photos de tes voyages ou de tes activités ?",
+    "Quelle est l'histoire derrière cette photo ?"
+  ],
+
+  "reseaux": [
+    "Tu utilises d'autres réseaux sociaux où tu partages tes activités ?",
+    "J'aime bien découvrir les centres d'intérêt des personnes avec qui je discute.",
+    "Depuis combien de temps utilises-tu ce compte ?",
+    "Tu partages souvent des moments de ton quotidien sur les réseaux ?",
+    "Quels réseaux sociaux utilises-tu principalement ?"
+  ],
+
+  "metier": [
+    "Comment se déroule une journée classique dans ton travail ?",
+    "Qu'est-ce qui t'a donné envie de choisir ce métier ?",
+    "Depuis combien de temps exerces-tu cette activité ?",
+    "Quelle est la partie de ton travail que tu préfères ?",
+    "Tu peux me raconter comment tu as commencé dans ce domaine ?"
+  ],
+
+  "voyage": [
+    "Quel endroit as-tu préféré visiter jusqu'à présent ?",
+    "Qu'est-ce que tu apprécies le plus lorsque tu voyages ?",
+    "Tu voyages souvent pour le travail ou pour le plaisir ?",
+    "Quel pays aimerais-tu découvrir un jour ?",
+    "Quel est ton plus beau souvenir de voyage ?"
+  ],
+
+  "investissement": [
+    "Je préfère toujours me renseigner avant toute décision financière.",
+    "Je ne prends jamais de décision d'investissement uniquement sur les conseils d'une personne rencontrée en ligne.",
+    "J'aime comprendre un sujet avant de m'engager.",
+    "Je préfère garder mes choix financiers personnels.",
+    "Avant d'investir, je vérifie toujours les informations par moi-même."
+  ],
+
+  "general": [
+    "Raconte-moi quelque chose que tu aimes vraiment dans la vie.",
+    "Quels sont tes loisirs ou tes passions ?",
+    "Qu'est-ce qui te rend heureux au quotidien ?",
+    "Quel est un souvenir qui t'a marqué ?",
+    "Quels sont tes projets pour les prochains mois ?"
+  ]
+}
